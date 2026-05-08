@@ -219,3 +219,6 @@ __marimo__/
 
 # Fasta files
 *.fasta
+
+# CSV files
+*.csv
